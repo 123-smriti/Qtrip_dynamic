@@ -52,7 +52,7 @@ QTrip-Dynamic/
 The application is deployed on Render using separate frontend and backend services.
 
 - **Frontend:** [Live Website](YOUR_FRONTEND_URL)
-- **Backend:** [Cities API](YOUR_BACKEND_API_URL)
+- **Backend:** https://qtrip-backend-tool.onrender.com
 
 ## 🔮 Future Improvements
 
