@@ -1,102 +1,54 @@
-# QTrip Dynamic
+QTrip Dynamic 🌍
+A dynamic travel and adventure booking platform where users can explore destinations, discover adventures, and make reservations.
 
-QTrip Dynamic is a travel and adventure discovery website. Visitors can browse destinations, explore available adventures, view adventure details, and submit reservations.
+🔗 Live Demo: QTrip Dynamic
 
-## Live Demo
+Overview
+QTrip Dynamic is a responsive travel booking web application built with JavaScript, Node.js, and Express.js. It allows users to browse destinations, explore adventure details, and make reservations through an interactive interface.
 
-- **Frontend:** https://qtrip-frontend-01si.onrender.com/
-- **Backend API:** https://qtrip-backend-tool.onrender.com/cities
-
-## Features
-
-- Browse travel destinations
-- Explore adventures by city
-- View adventure details
-- Filter and discover activities
-- Submit adventure reservations
-- View reservation information
-- Responsive interface for different screen sizes
-
-## Tech Stack
-
-| Area | Technologies |
-|---|---|
-| Frontend | HTML, CSS, JavaScript, Bootstrap |
-| Backend | Node.js, Express.js |
-| Data storage | LowDB with a JSON file |
-| API | REST |
-| Deployment | Render |
-
-## Project Structure
-
-```text
-QTripDynamic/
+Features
+Dynamic Destinations: Browse available cities and travel destinations.
+Adventure Discovery: Explore adventure listings and detailed information.
+Reservation System: Book adventures through an interactive reservation workflow.
+Responsive UI: Optimized for different screen sizes.
+REST API Integration: Fetch and display dynamic data from the backend.
+🛠️ Tech Stack
+Category	Technologies
+Frontend	HTML5, CSS3, JavaScript, Bootstrap
+Backend	Node.js, Express.js
+Database	LowDB
+API	REST APIs
+Deployment	Render
+Version Control	Git & GitHub
+📁 Project Structure
+QTrip-Dynamic/
 ├── backend/
-│   ├── db.json
-│   ├── random_data.js
 │   ├── server.js
+│   ├── db.json
 │   └── package.json
+│
 ├── frontend/
 │   ├── conf/
 │   ├── css/
 │   ├── modules/
 │   ├── pages/
 │   └── index.html
-├── .gitignore
+│
 └── README.md
-```
+Deployment
+The application is deployed on Render with separate frontend and backend services.
 
-## Run Locally
+Frontend: Live Website
+Backend: Cities API
+Future Improvements
+Migrate to MongoDB for persistent data storage.
+Implement user authentication and authorization.
+Add advanced search and filtering.
+Improve booking management and validation.
+Author
+Smriti
 
-### 1. Clone the repository
+Software Engineer | Full-Stack Developer |
 
-```bash
-git clone https://github.com/YOUR_USERNAME/QTripDynamic.git
-cd QTripDynamic
-```
-
-### 2. Start the backend
-
-```bash
-cd backend
-npm install
-npm start
-```
-
-The backend server listens on port `8082`.
-
-### 3. Configure the frontend API endpoint
-
-The frontend API endpoint is configured in `frontend/conf/index.js`. The supplied project currently points to the deployed backend:
-
-```js
-const config = {
-  backendEndpoint: "https://qtrip-backend-tool.onrender.com"
-};
-```
-
-To use your local backend, change the endpoint to:
-
-```js
-const config = {
-  backendEndpoint: "http://localhost:8082"
-};
-```
-
-### 4. Start the frontend
-
-Serve the `frontend` directory using a local static web server, such as the VS Code Live Server extension. Open `frontend/index.html` through that server.
-
-## Notes
-
-- The backend uses a local JSON file (`backend/db.json`) through LowDB for data storage.
-- The frontend currently uses the deployed backend URL by default.
-- This repository is an educational portfolio project. Retain appropriate attribution and publish or redistribute institute-provided or third-party materials only where you have permission.
-
-## Author
-
-**Smriti Kumari**
-
-Software Engineer | Full-Stack Developer
-
-- GitHub: https://github.com/123-smriti
+GitHub: 123-smriti
+⭐ If you find this project interesting, consider giving it a star!
