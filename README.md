@@ -2,7 +2,10 @@
 
 A dynamic travel and adventure booking platform where users can explore destinations, discover adventures, and make reservations.
 
-**🔗 Live Demo:** [QTrip Dynamic](YOUR_FRONTEND_URL)
+## 🔗 Live Demo
+
+- **Frontend:** [QTrip Dynamic](https://qtrip-frontend-01si.onrender.com)
+- **Backend API:** [QTrip Backend](https://qtrip-backend-tool.onrender.com)
 
 ## 📌 Overview
 
@@ -49,9 +52,9 @@ QTrip-Dynamic/
 
 ## 🚀 Deployment
 
-The application is deployed on Render using separate frontend and backend services.
+The application is deployed on Render with separate frontend and backend services.
 
-- **Frontend:** [Live Website](YOUR_FRONTEND_URL)
+- **Frontend:** https://qtrip-frontend-01si.onrender.com
 - **Backend:** https://qtrip-backend-tool.onrender.com
 
 ## 🔮 Future Improvements
@@ -64,8 +67,7 @@ The application is deployed on Render using separate frontend and backend servic
 
 ## 👩‍💻 Author
 
-**Smriti**
-
+**Smriti**  
 Software Engineer | Full-Stack Developer
 
 - **GitHub:** [@123-smriti](https://github.com/123-smriti)
@@ -73,4 +75,5 @@ Software Engineer | Full-Stack Developer
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+
 
