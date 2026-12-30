@@ -1,79 +1,52 @@
-# 🌍 QTrip Dynamic
+# QTrip
 
-A dynamic travel and adventure booking platform where users can explore destinations, discover adventures, and make reservations.
+QTrip is a travel discovery and adventure reservation web app built with vanilla JavaScript, HTML, CSS and an Express/LowDB API.
 
-## 🔗 Live Demo
+## Features
 
-- **Frontend:** [QTrip Dynamic](https://qtrip-frontend-01si.onrender.com)
-- **Backend API:** [QTrip Backend](https://qtrip-backend-tool.onrender.com)
+- Search destinations, categories and listed experiences with live suggestions.
+- Browse the full catalog or a destination and combine destination, category, duration and price filters.
+- Sort by listed price and carry discovery selections through to experience details.
+- Review experience details, gallery images, global availability and per-person pricing.
+- Review a booking summary before submitting a reservation to the backend.
+- See an explicit empty state for ratings, reviews and other details that the catalog does not provide.
+- Responsive layouts for desktop, tablet and mobile.
 
-## 📌 Overview
+Experience names, descriptions, prices, durations, categories and availability are rendered from the existing API data. Ratings, reviews, login, newsletter sign-up, contact details and social accounts are not provided by the current backend and are not represented as working QTrip features.
 
-QTrip Dynamic is a responsive travel booking web application built using JavaScript, Node.js, and Express.js. It enables users to explore destinations, browse adventure details, and book travel experiences through an interactive interface.
+## Run locally
 
-## ✨ Features
+1. Install the backend dependencies from `backend` and start the API with `npm start`. The API listens on port `8082` by default.
+2. Serve the `frontend` directory from a local static HTTP server. Open its `index.html` through that server; ES modules generally do not run from a `file:` URL.
+3. To use a local API, set `backendEndpoint` in `frontend/src/config/index.js` to the local API URL. The current setting points to the deployed QTrip API.
 
-- **Dynamic Destinations** – Browse available cities and travel destinations.
-- **Adventure Discovery** – Explore adventure listings and detailed information.
-- **Reservation System** – Book adventures through an interactive booking workflow.
-- **Responsive Design** – Optimized for desktop, tablet, and mobile devices.
-- **REST API Integration** – Fetch and display dynamic data from the backend.
+## Existing routes
 
-## 🛠️ Tech Stack
+- `frontend/index.html` — destination discovery and featured adventures.
+- `frontend/pages/adventures/` — searchable adventure catalog; optional `city`, `category`, `q`, `duration`, `minPrice`, `maxPrice` and `sort` query parameters.
+- `frontend/pages/adventures/?city=<city-id>` — adventures filtered to a destination.
+- `frontend/pages/adventures/detail/?adventure=<adventure-id>` — adventure details and reservation form.
+- `frontend/pages/adventures/booking/?adventure=<adventure-id>&date=<YYYY-MM-DD>&person=<count>` — booking review and reservation submission.
+- `frontend/pages/adventures/reservations/` — reservations returned by the API.
 
-| Category | Technologies |
-|---|---|
-| Frontend | HTML5, CSS3, JavaScript, Bootstrap |
-| Backend | Node.js, Express.js |
-| Database | LowDB |
-| API | REST APIs |
-| Deployment | Render |
-| Version Control | Git & GitHub |
+The backend is an Express API backed by `backend/db.json`. Its routes handle destination and adventure reads and reservation creation. The booking review page submits only after the customer confirms; its success state is shown only after the API accepts the reservation. Availability is global per experience in the current backend, not date-specific inventory. The frontend does not add authentication, payment processing, ratings, reviews, or locally invented booking confirmations.
 
-## 📁 Project Structure
+## Project structure
 
-```text
-QTrip-Dynamic/
-│
-├── backend/
-│   ├── server.js
-│   ├── db.json
-│   └── package.json
-│
-├── frontend/
-│   ├── conf/
-│   ├── css/
-│   ├── modules/
-│   ├── pages/
-│   └── index.html
-│
-└── README.md
 ```
-
-## 🚀 Deployment
-
-The application is deployed on Render with separate frontend and backend services.
-
-- **Frontend:** https://qtrip-frontend-01si.onrender.com
-- **Backend:** https://qtrip-backend-tool.onrender.com
-
-## 🔮 Future Improvements
-
-- Migrate to MongoDB for scalable data storage.
-- Implement user authentication and authorization.
-- Add advanced search and filtering options.
-- Improve booking management and validation.
-- Introduce user profiles and booking history.
-
-## 👩‍💻 Author
-
-**Smriti**  
-Software Engineer | Full-Stack Developer
-
-- **GitHub:** [@123-smriti](https://github.com/123-smriti)
-
----
-
-⭐ If you find this project interesting, consider giving it a star!
-
-
+backend/
+  server.js          starts the server
+  data/db.json       LowDB data
+  src/app.js         Express setup
+  src/routes/        cities, adventures, reservations
+  src/db.js          database connection
+frontend/
+  index.html
+  pages/             HTML pages
+  src/pages/         one script per page
+  src/components/    header and footer
+  src/config/        API URL
+  src/utils/         helpers
+  styles/            CSS
+  assets/            images
+```

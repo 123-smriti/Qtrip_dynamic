@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142b45">
+  <title>Review your booking — QTrip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../../../styles/main.css">
+</head>
+<body data-root="../../../" data-active="adventures">
+  <header class="site-header" id="site-header"></header>
+  <main class="page-main booking-review-main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../../">Home</a><span aria-hidden="true"> / </span>
+        <a href="../../../pages/adventures/">Explore adventures</a><span aria-hidden="true"> / </span>
+        <span>Review booking</span>
+      </nav>
+      <div class="page-heading">
+        <span class="eyebrow">One last look</span>
+        <h1>Review your booking</h1>
+        <p>Check your experience, date and group size. Your reservation is only sent when you confirm below.</p>
+      </div>
+
+      <div class="status-message" id="booking-loading" role="status">
+        <p>Loading your booking details…</p>
+      </div>
+      <div class="status-message" id="booking-status" role="status" hidden></div>
+      <div class="booking-review-layout" id="booking-review-layout" hidden>
+        <section class="booking-review-card" aria-labelledby="review-activity-name">
+          <div class="booking-review-activity">
+            <img id="review-activity-image" alt="" hidden>
+            <div>
+              <span class="eyebrow">Your experience</span>
+              <h2 id="review-activity-name"></h2>
+              <p id="review-activity-location"></p>
+              <p id="review-activity-duration"></p>
+            </div>
+          </div>
+          <dl class="booking-review-facts">
+            <div><dt>Date</dt><dd id="review-date"></dd></div>
+            <div><dt>Travellers</dt><dd id="review-persons"></dd></div>
+            <div><dt>Price per person</dt><dd id="review-unit-price"></dd></div>
+          </dl>
+          <div class="booking-total review-total">
+            <span>Total</span>
+            <strong id="review-total"></strong>
+          </div>
+          <a class="text-link" id="edit-booking-link" href="../">Edit date or travellers</a>
+        </section>
+
+        <section class="booking-review-card customer-card" aria-labelledby="customer-details-title">
+          <h2 id="customer-details-title">Your details</h2>
+          <p>We’ll use your name to identify this reservation.</p>
+          <form id="booking-confirm-form" novalidate>
+            <label for="customer-name">Full name</label>
+            <input class="field-control" id="customer-name" type="text" name="name" autocomplete="name" maxlength="80" required>
+            <p class="form-message" id="booking-submit-message" role="alert" aria-live="polite"></p>
+            <button class="button button-orange" id="confirm-booking" type="submit">Confirm reservation</button>
+            <p class="booking-note">No payment is collected on this site. Your reservation is confirmed only after the QTrip booking service accepts it.</p>
+          </form>
+        </section>
+      </div>
+
+      <section class="booking-confirmation" id="booking-confirmation" role="status" hidden>
+        <span class="confirmation-mark" aria-hidden="true">✓</span>
+        <h2>Reservation confirmed</h2>
+        <p id="confirmation-copy">The QTrip booking service confirmed your reservation.</p>
+        <a class="button button-orange" href="../../../pages/adventures/reservations/">View my reservations</a>
+        <a class="text-link" href="../../../pages/adventures/">Explore more adventures</a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="../../../src/pages/booking.js"></script>
+</body>
+</html>
